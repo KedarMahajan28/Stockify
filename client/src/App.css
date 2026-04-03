@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body, #root {
+    height: 100%;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top right, #1a203c, #0d1117) no-repeat scroll;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: rgba(30, 41, 59, 0.45) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 16px !important;
+    color: #e2e8f0 !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3) !important;
+}
+
+.premium-shadow {
+    box-shadow: 0 10px 40px -10px rgba(0,0,0,0.5) !important;
+}
+
+/* Inputs */
+input[type=text], input[type=password], input[type=email], textarea.materialize-textarea {
+    color: #f1f5f9 !important;
+    border-bottom: 1px solid rgba(255,255,255,0.3) !important;
+}
+
+input[type=text]:focus {
+    border-bottom: 1px solid #60a5fa !important;
+    box-shadow: 0 1px 0 0 #60a5fa !important;
+}
+
+/* Typography Enhancements */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #60a5fa, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.glow-text {
+    text-shadow: 0 0 20px rgba(96, 165, 250, 0.4);
+}
+
+/* Navigation overrides */
+nav {
+    background: rgba(15, 23, 42, 0.7) !important;
+    backdrop-filter: blur(10px) !important;
+    border-bottom: 1px solid rgba(255,255,255,0.05) !important;
+    box-shadow: none !important;
+}
+
+nav ul a {
+    color: #cbd5e1 !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+nav ul a:hover {
+    background-color: rgba(255,255,255,0.05) !important;
+    color: #fff !important;
+}
+
+.brand-logo {
+    font-weight: 700 !important;
+    letter-spacing: -1px;
+    background: linear-gradient(135deg, #fff, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px !important;
+    text-transform: none !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.5px !important;
+    box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.25) !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4) !important;
+}
+
+.btn.blue { background: linear-gradient(135deg, #3b82f6, #2563eb) !important; }
+.btn.red { background: linear-gradient(135deg, #ef4444, #dc2626) !important; }
+
+/* Dashboard Adjustments */
+.dashboard-container {
+    padding-top: 2rem;
+}
+
+/* Auth0 Login Page */
+.login-container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Animations */
+.animate-fade-in {
+    animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Materialize Tabs Overrides */
+.tabs {
+    background-color: rgba(30, 41, 59, 0.5) !important;
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.tabs .tab a {
+    color: #94a3b8 !important;
+    font-weight: 600;
+}
+
+.tabs .tab a:hover, .tabs .tab a.active {
+    color: #60a5fa !important;
+    background-color: rgba(96, 165, 250, 0.1) !important;
+}
+
+.tabs .indicator {
+    background-color: #60a5fa !important;
+}
+
+/* Loading Spoilers */
+.loading-text {
+    color: #94a3b8;
+    margin-top: 15px;
+    font-weight: 500;
+    animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* Dropdown styling overriding Materialize */
+.dropdown-content {
+    background-color: #1e293b !important;
+    border-radius: 8px !important;
+}
+
+.dropdown-content li>a {
+    color: #cbd5e1 !important;
+}
+
+.dropdown-content li:hover {
+    background-color: rgba(255,255,255,0.1) !important;
+}
