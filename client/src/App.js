@@ -31,9 +31,7 @@ function App() {
                 <Route path="/advisor" element={<ProtectedRoute component={AiAdvisor} />} />
                 <Route path="*" element={<NoMatch />} />
             </Routes>
-            <footer>
-                <Footer />
-            </footer>
+            <Footer />
         </>
     );
 }

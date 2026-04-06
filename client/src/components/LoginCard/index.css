@@ -1,3 +1,181 @@
-.login-container {
-    height: 100%;
+/* ============================================
+   LOGIN CARD – index.css
+   ============================================ */
+
+/* Outer card shell */
+.lc-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: visible;
+}
+
+/* Top gradient accent bar */
+.lc-accent-bar {
+    height: 3px;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6, #ec4899);
+    border-radius: 24px 24px 0 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+}
+
+/* Glow behind card */
+.lc-glow-ring {
+    position: absolute;
+    inset: -1px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.3), rgba(139, 92, 246, 0.2), rgba(0,0,0,0));
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Inner glass panel */
+.lc-inner {
+    position: relative;
+    z-index: 1;
+    background: rgba(15, 23, 42, 0.75);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 2.5rem 2.25rem 2rem;
+    box-shadow:
+        0 0 0 1px rgba(255,255,255,0.04) inset,
+        0 40px 80px -20px rgba(0,0,0,0.6),
+        0 0 60px rgba(59, 130, 246, 0.08);
+}
+
+/* Logo mark row */
+.lc-logo-mark {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1.8rem;
+}
+.lc-logo-text {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #fff 40%, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Card heading */
+.lc-title {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: #f1f5f9;
+    letter-spacing: -0.03em;
+    margin: 0 0 0.55rem;
+    line-height: 1.2;
+}
+.lc-subtitle {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: #64748b;
+    margin: 0 0 1.75rem;
+}
+
+/* Divider */
+.lc-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 1.25rem;
+}
+.lc-divider span {
+    flex: 1;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.07);
+}
+.lc-divider p {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #475569;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Button wrapper – override Materialize so button fills the card */
+.lc-btn-wrap {
+    margin-bottom: 1.25rem;
+}
+.lc-btn-wrap button,
+.lc-btn-wrap .btn {
+    width: 100% !important;
+    height: 48px !important;
+    line-height: 48px !important;
+    font-size: 0.95rem !important;
+    font-weight: 600 !important;
+    border-radius: 12px !important;
+    background: linear-gradient(135deg, #3b82f6, #6366f1) !important;
+    text-transform: none !important;
+    letter-spacing: 0.02em !important;
+    box-shadow: 0 4px 20px rgba(59, 130, 246, 0.35) !important;
+    transition: all 0.25s ease !important;
+}
+.lc-btn-wrap button:hover,
+.lc-btn-wrap .btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 28px rgba(59, 130, 246, 0.5) !important;
+    background: linear-gradient(135deg, #2563eb, #4f46e5) !important;
+}
+
+/* Terms text */
+.lc-terms {
+    font-size: 0.75rem;
+    color: #475569;
+    text-align: center;
+    margin: 0 0 1.5rem;
+    line-height: 1.6;
+}
+.lc-link {
+    color: #60a5fa;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.lc-link:hover {
+    color: #93c5fd;
+}
+
+/* Trust badges */
+.lc-badges {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    padding-top: 1.25rem;
+}
+.lc-badge {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: #475569;
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+}
+.lc-badge:hover {
+    color: #94a3b8;
+}
+.lc-badge svg {
+    flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .lc-inner {
+        padding: 2rem 1.5rem 1.75rem;
+    }
+    .lc-title {
+        font-size: 1.4rem;
+    }
 }

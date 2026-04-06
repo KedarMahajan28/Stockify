@@ -89,6 +89,7 @@ nav ul a:hover {
     letter-spacing: -1px;
     background: linear-gradient(135deg, #fff, #94a3b8);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -186,4 +187,61 @@ nav ul a:hover {
 
 .dropdown-content li:hover {
     background-color: rgba(255,255,255,0.1) !important;
+}
+
+/* ── Modern Footer ── */
+.site-footer {
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(9, 14, 27, 0.6);
+    backdrop-filter: blur(8px);
+}
+.site-footer-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.5rem 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.footer-brand-name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #fff 40%, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.footer-copy {
+    font-size: 0.8rem;
+    color: #475569;
+    margin: 0;
+}
+.footer-links {
+    display: flex;
+    gap: 1.25rem;
+}
+.footer-link {
+    font-size: 0.8rem;
+    color: #475569;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-link:hover {
+    color: #94a3b8;
+}
+@media (max-width: 640px) {
+    .site-footer-inner {
+        padding: 1.25rem 1.5rem;
+        flex-direction: column;
+        text-align: center;
+    }
 }

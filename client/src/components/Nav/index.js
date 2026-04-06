@@ -19,7 +19,7 @@ function Nav() {
                 <div className="navbar-fixed">
                     <nav className="black" role="navigation">
                         <div className="nav-wrapper container">
-                        <a id="logo-container" className="brand-logo">Stock Tracker</a>
+                        <a id="logo-container" className="brand-logo">Stockify</a>
                         <a href="#" data-target="nav-mobile" className="sidenav-trigger"><i className="material-icons">menu</i></a>
                             <ul className="right hide-on-med-and-down">
                                 <li><Link to="/dashboard">Dashboard</Link></li>
@@ -48,7 +48,7 @@ function Nav() {
             <div className="navbar-fixed">
                 <nav className="black" role="navigation">
                     <div className="nav-wrapper container">
-                    <a id="logo-container" className="brand-logo">Stock Tracker</a>
+                    <a id="logo-container" className="brand-logo">Stockify</a>
                     <a href="#" data-target="nav-mobile" className="sidenav-trigger"><i className="material-icons">menu</i></a>
                         <ul className="right hide-on-med-and-down">
                             <li><AuthenticationBtn /></li>
